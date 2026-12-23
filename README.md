@@ -73,6 +73,6 @@ The system aims to eliminate manual attendance marking, reduce proxy attendance,
  
  Team Members
  
- Busireddy Thrisha  V25BE11B8
- G S Satheesh  V25BE11G6 
- K. Bhavitha  V25BE11K11 
+ Busireddy Thrisha    V25BE11B8
+ G S Satheesh         V25BE11G6 
+ K. Bhavitha          V25BE11K11 
